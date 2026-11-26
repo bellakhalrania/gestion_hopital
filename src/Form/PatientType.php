@@ -20,7 +20,8 @@ class PatientType extends AbstractType
             ->add('dateEntree')
             ->add('medecin', EntityType::class, [
                 'class' => Medecin::class,
-                'choice_label' => 'id',
+                'choice_label' => fn(Medecin $m) => $m->getIdMedecin() . ' | ' . $m->getNomPrenom(),
+                'placeholder' => 'Veuillez choisir un médecin',
             ])
         ;
     }
