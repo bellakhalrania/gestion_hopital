@@ -3,8 +3,11 @@
 {% block title %}New Medecin{% endblock %}
 
 {% block body %}
-    <h1>Create new Medecin</h1>
-
+<div class="card card-primary">
+    <div class="card-header">
+        <h3 class="card-title"><i class="fas fa-plus mr-2"></i>Create new Medecin</h3>
+    </div>
+    <div class="card-body">
     {{ include('medecin/_form.html.twig') }}
 
     <a href="{{ path('app_medecin_index') }}">back to list</a>

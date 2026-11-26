@@ -3,8 +3,11 @@
 {% block title %}Edit Patient{% endblock %}
 
 {% block body %}
-    <h1>Edit Patient</h1>
-
+<div class="card card-primary">
+    <div class="card-header">
+        <h3 class="card-title"><i class="fas fa-pencil-alt mr-2"></i>Edit Patient</h3>
+    </div>
+    <div class="card-body">
     {{ include('patient/_form.html.twig', {'button_label': 'Update'}) }}
 
     <a href="{{ path('app_patient_index') }}">back to list</a>
